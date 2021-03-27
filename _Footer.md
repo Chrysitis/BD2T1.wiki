@@ -1,0 +1,1 @@
+[Funcionamiento y datos de prueba.](https://github.com/Chrysitis/BD2T1/wiki/Funcionamiento-y-datos-de-prueba.)
