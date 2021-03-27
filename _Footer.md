@@ -7,5 +7,7 @@ Un RESTful API es un tipo de aplicación que usa peticiones HTTP para acceder y 
 
 Las siguientes páginas indican los pasos realizados para el desarrollo de la aplicación:
 
+[Instalación de PostgreSQL](https://github.com/Chrysitis/BD2T1/wiki/Instalaci%C3%B3n-de-PostgreSQL)
+
 
 [Funcionamiento y datos de prueba.](https://github.com/Chrysitis/BD2T1/wiki/Funcionamiento-y-datos-de-prueba.)
