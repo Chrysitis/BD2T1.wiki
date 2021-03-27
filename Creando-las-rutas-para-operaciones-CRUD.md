@@ -47,20 +47,20 @@ Para esta consulta  haremos un put sobre el endpoint /Locales/:id para así pode
 Para esta consulta,se combinarán el GET y POST para usar la cláusula UPDATE.
 
 
-  const updateLocales = (request, response) => {
-    const IDlocalP= parseInt(request.params.id)
-    const {nombreP, ubicacionP, telefonoP} = request.body
-    pool.query(
-      'UPDATE Locales SET nombre = $1, ubicacion = $2, telefono = $3 WHERE IDlocal = $4',
-      [nombreP, ubicacionP, telefonoP, IDlocalP],
-      (error, results) => {
-        if (error) {
-          throw error
-        }
-        response.status(200).send(`User modified with ID: ${IDlocalP}`)
+      const updateLocales = (request, response) => {
+         const IDlocalP= parseInt(request.params.id)
+         const {nombreP, ubicacionP, telefonoP} = request.body
+         pool.query(
+          'UPDATE Locales SET nombre = $1, ubicacion = $2, telefono = $3 WHERE IDlocal = $4',
+          [nombreP, ubicacionP, telefonoP, IDlocalP],
+          (error, results) => {
+             if (error) {
+                throw error
+              }
+              response.status(200).send(`User modified with ID: ${IDlocalP}`)
+          }
+        )
       }
-    )
-  }
 
 **DELETE** Locales
 
